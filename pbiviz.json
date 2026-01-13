@@ -1,0 +1,26 @@
+{
+    "visual": {
+        "name": "defaultDateSlicer",
+        "displayName": "Default Date Slicer",
+        "guid": "defaultDateSlicer8300A1B261004C1B81DF704C6AB18C94",
+        "visualClassName": "Visual",
+        "version": "1.0.0.0",
+        "description": "Date range slicer with configurable default dates and quick-select presets",
+        "supportUrl": "https://github.com/yourusername/default_date_slicer",
+        "gitHubUrl": "https://github.com/yourusername/default_date_slicer"
+    },
+    "apiVersion": "5.3.0",
+    "author": {
+        "name": "Custom Visual Developer",
+        "email": "developer@example.com"
+    },
+    "assets": {
+        "icon": "assets/icon.png"
+    },
+    "externalJS": null,
+    "style": "style/visual.less",
+    "capabilities": "capabilities.json",
+    "dependencies": null,
+    "stringResources": [],
+    "version": "1.0.0.0"
+}

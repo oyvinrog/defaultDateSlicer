@@ -1,0 +1,108 @@
+// Import flatpickr styles
+@import (inline) "../node_modules/flatpickr/dist/flatpickr.min.css";
+
+.date-slicer-container {
+    font-family: "Segoe UI", wf_segoe-ui_normal, helvetica, arial, sans-serif;
+    padding: 15px;
+    background-color: #ffffff;
+    height: 100%;
+    overflow: auto;
+    box-sizing: border-box;
+}
+
+.date-picker-section {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.date-input-group {
+    display: flex;
+    flex-direction: column;
+
+    label {
+        font-size: 13px;
+        font-weight: 600;
+        margin-bottom: 6px;
+        color: #333333;
+    }
+
+    .date-input {
+        padding: 8px 12px;
+        border: 1px solid #d0d0d0;
+        border-radius: 2px;
+        font-size: 14px;
+        font-family: "Segoe UI", wf_segoe-ui_normal, helvetica, arial, sans-serif;
+        cursor: pointer;
+        background-color: #ffffff;
+        transition: border-color 0.2s ease;
+
+        &:hover {
+            border-color: #00bcf2;
+        }
+
+        &:focus {
+            outline: none;
+            border-color: #00bcf2;
+            box-shadow: 0 0 0 1px #00bcf2;
+        }
+
+        &::placeholder {
+            color: #999999;
+        }
+    }
+}
+
+.preset-buttons-section {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding-top: 5px;
+}
+
+.preset-button {
+    padding: 8px 14px;
+    background-color: #f3f2f1;
+    border: 1px solid #d0d0d0;
+    border-radius: 2px;
+    font-size: 13px;
+    font-weight: 600;
+    font-family: "Segoe UI", wf_segoe-ui_normal, helvetica, arial, sans-serif;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    white-space: nowrap;
+
+    &:hover {
+        background-color: #e1dfdd;
+        border-color: #c8c6c4;
+    }
+
+    &:active {
+        background-color: #d2d0ce;
+    }
+
+    &:focus {
+        outline: 1px solid #00bcf2;
+        outline-offset: 2px;
+    }
+}
+
+// Override some flatpickr styles to match PowerBI theme
+.flatpickr-calendar {
+    font-family: "Segoe UI", wf_segoe-ui_normal, helvetica, arial, sans-serif;
+}
+
+.flatpickr-day.selected,
+.flatpickr-day.selected:hover {
+    background: #00bcf2;
+    border-color: #00bcf2;
+}
+
+.flatpickr-day.today {
+    border-color: #00bcf2;
+}
+
+.flatpickr-day:hover {
+    background: #e1dfdd;
+}

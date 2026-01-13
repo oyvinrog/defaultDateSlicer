@@ -1,0 +1,38 @@
+# Node modules
+node_modules/
+
+# Build output
+.tmp/
+dist/
+*.pbiviz
+
+# Webpack bundle analyzer
+webpack.statistics.*.html
+
+# Certificates
+*.pfx
+*.pem
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment variables
+.env
+.env.local
+
+.vscode
+
+# Package lock (optional - uncomment if you want to exclude)
+# package-lock.json

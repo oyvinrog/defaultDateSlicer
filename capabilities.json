@@ -1,0 +1,53 @@
+{
+    "dataRoles": [
+        {
+            "displayName": "Date Field",
+            "name": "dateField",
+            "kind": "Grouping"
+        }
+    ],
+    "dataViewMappings": [
+        {
+            "conditions": [
+                {
+                    "dateField": {
+                        "max": 1
+                    }
+                }
+            ],
+            "categorical": {
+                "categories": {
+                    "for": {
+                        "in": "dateField"
+                    },
+                    "dataReductionAlgorithm": {
+                        "top": {}
+                    }
+                }
+            }
+        }
+    ],
+    "objects": {
+        "general": {
+            "properties": {
+                "filter": {
+                    "type": {
+                        "filter": {}
+                    }
+                }
+            }
+        },
+        "dateSettings": {
+            "displayName": "Date Settings",
+            "properties": {
+                "defaultLookbackDays": {
+                    "displayName": "Default Lookback Days",
+                    "type": {
+                        "numeric": true
+                    }
+                }
+            }
+        }
+    },
+    "privileges": []
+}
