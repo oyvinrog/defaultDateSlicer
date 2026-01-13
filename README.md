@@ -5,6 +5,10 @@
 
 A PowerBI date slicer that **automatically applies default dates** when your report loads. No more stale data, no more user complaints.
 
+## 📥 [Download Latest Release](https://github.com/oyvinrog/defaultDateSlicer/releases/latest)
+
+[![GitHub Release](https://img.shields.io/github/v/release/oyvinrog/defaultDateSlicer?style=for-the-badge&logo=github&label=Download%20Latest)](https://github.com/oyvinrog/defaultDateSlicer/releases/latest)
+
 ---
 
 ## ⚡ Quick Start (3 Steps)
